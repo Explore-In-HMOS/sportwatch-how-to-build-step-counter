@@ -1,0 +1,11 @@
+<div class="container">
+    <text class="title">
+        Steps: {{ workoutSteps }}
+    </text>
+    <div class="btn" style="background-color: {{ workoutRunning ? '#0000FF' : '#00FF00' }};" @click="toggleWorkout">
+        <text> {{ workoutRunning ? 'Pause' : 'Start' }} </text>
+    </div>
+    <div class="btn" style="background-color: #FF0000;" @click="endWorkout">
+        <text> Stop </text>
+    </div>
+</div>
